@@ -15,7 +15,7 @@ export function Logo({ className = "" }: { className?: string }) {
 const crescent =
   "M1098 492C985 492 912 590 912 717S985 944 1098 944C1158 940 1160 860 1110 842 1050 822 1020 780 1020 717S1050 610 1110 590C1160 570 1155 494 1098 492Z";
 
-/** Isotipo gigante de neón. Comparte coordenadas con mascota-hero.png (1236×1080). */
+/** Isotipo gigante de neón. Comparte coordenadas con mascota-hero.webp (1236×1080). */
 export function NeonMark({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 1236 1080" aria-hidden className={`overflow-visible ${className}`}>

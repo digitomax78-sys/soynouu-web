@@ -1,5 +1,5 @@
 import Image from "next/image";
-import mascot from "../../public/images/mascota-hero.png";
+import mascot from "../../public/images/mascota-hero.webp";
 import { Button } from "./Button";
 import { NeonMark } from "./brand";
 

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import mascot from "../../public/images/mascota-cta.png";
+import mascot from "../../public/images/mascota-cta.webp";
 import { site } from "@/content/site";
 import { Button } from "./Button";
 

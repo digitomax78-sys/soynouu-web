@@ -6,6 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "pages:build": "node scripts/pages.mjs",
+    "pages:deploy": "node scripts/pages.mjs --push",
     "lint": "eslint"
   },
   "dependencies": {
