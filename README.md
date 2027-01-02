@@ -1,4 +1,4 @@
-# nöou: landing page
+# Noou: landing page
 
 Next.js, React y Tailwind CSS.
 

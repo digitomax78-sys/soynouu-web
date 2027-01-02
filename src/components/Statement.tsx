@@ -7,9 +7,9 @@ export function Statement() {
   return (
     <section className="on-light relative z-10 -my-10 text-night sm:-my-16 lg:-my-20">
       <CurvedBackground shape="lens" />
-      <div className="wrap relative flex flex-col items-center py-16 text-center lg:py-20">
+      <div className="wrap relative flex flex-col items-center pt-20 pb-16 text-center sm:pt-28 lg:pt-32 lg:pb-20">
         <svg aria-hidden viewBox="0 0 90 32" className="mb-3 w-16 lg:w-22" fill="none">
-          <path d="M9 23Q45-5 81 23" stroke="#8f13e2" strokeWidth="16" strokeLinecap="round" />
+          <path d="M9 23Q45-5 81 23" stroke="#913ca4" strokeWidth="16" strokeLinecap="round" />
         </svg>
         <h2 className="title text-[clamp(2.2rem,5vw,4rem)]">
           Convertimos tus ideas <br className="hidden sm:block" />

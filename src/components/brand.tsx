@@ -1,13 +1,14 @@
+// Trazos extraídos de la guía de marca oficial (versión para fondo negro). No modificar.
+const logoAccent =
+  "M272.8 44.5L263.3 30.2C261 26.7 261.9 21.9 265.4 19.7C266.8 18.8 268.3 18 269.7 17.2C289.9 5.6 312.9 -0.4 336.4 -0.4C359.6 -0.4 382.5 5.5 402.5 16.8C403.3 17.3 404.1 17.7 404.9 18.2C408.5 20.3 409.6 25.1 407.4 28.7L398.2 43.2C396.1 46.5 391.9 47.5 388.6 45.6C388.3 45.4 387.9 45.2 387.6 45C372.1 36.2 354.4 31.6 336.4 31.6C318.2 31.6 300.4 36.3 284.8 45.2C284 45.7 283.1 46.2 282.3 46.7C279 48.7 274.9 47.7 272.8 44.5Z";
+const logoLetters =
+  "M172.4 81.9C187.4 97.1 194.9 118.4 194.9 145.7L194.9 264.6L143.3 264.6L143.3 152.7C143.3 136.6 139.2 124.2 131.1 115.5C123 106.9 111.9 102.6 97.9 102.6C83.6 102.6 72.4 106.9 64.2 115.5C55.9 124.2 51.8 136.6 51.8 152.7L51.8 264.6L0.2 264.6L0.2 62L51.8 62L51.8 87.2C58.7 78.4 67.5 71.5 78.2 66.5C88.9 61.5 100.6 59 113.4 59C137.7 59 157.4 66.6 172.4 81.9ZM361.1 216.5C369.3 212 375.9 205.2 380.8 196.2C385.7 187.2 388.2 176.2 388.2 163.3C388.2 144 383.1 129.2 372.9 118.8C362.7 108.5 350.2 103.3 335.4 103.3C320.7 103.3 308.3 108.5 298.4 118.8C288.4 129.2 283.4 144 283.4 163.3C283.4 182.5 288.3 197.3 298 207.7C307.7 218.1 319.9 223.3 334.7 223.3C344 223.3 352.8 221 361.1 216.5ZM281.6 254.9C265.8 246.2 253.5 234 244.5 218.1C235.5 202.3 231.1 184 231.1 163.3C231.1 142.5 235.7 124.3 244.9 108.4C254.1 92.6 266.7 80.3 282.7 71.6C298.7 63 316.5 58.7 336.2 58.7C355.8 58.7 373.7 63 389.7 71.6C405.6 80.3 418.2 92.6 427.5 108.4C436.7 124.3 441.3 142.5 441.3 163.3C441.3 184 436.6 202.3 427.1 218.1C417.6 234 404.8 246.2 388.7 254.9C372.6 263.5 354.6 267.9 334.7 267.9C315 267.9 297.3 263.5 281.6 254.9ZM596.4 216.5C604.6 212 611.2 205.2 616.1 196.2C621 187.2 623.5 176.2 623.5 163.3C623.5 144 618.4 129.2 608.2 118.8C598 108.5 585.5 103.3 570.8 103.3C556 103.3 543.6 108.5 533.7 118.8C523.7 129.2 518.8 144 518.8 163.3C518.8 182.5 523.6 197.3 533.3 207.7C543 218.1 555.3 223.3 570 223.3C579.4 223.3 588.2 221 596.4 216.5ZM516.9 254.9C501.2 246.2 488.8 234 479.8 218.1C470.9 202.3 466.4 184 466.4 163.3C466.4 142.5 471 124.3 480.2 108.4C489.4 92.6 502 80.3 518 71.6C534 63 551.8 58.7 571.5 58.7C591.2 58.7 609 63 625 71.6C641 80.3 653.6 92.6 662.8 108.4C672 124.3 676.6 142.5 676.6 163.3C676.6 184 671.9 202.3 662.4 218.1C652.9 234 640.2 246.2 624.1 254.9C607.9 263.5 589.9 267.9 570 267.9C550.3 267.9 532.6 263.5 516.9 254.9ZM907.5 62L907.5 264.6L855.5 264.6L855.5 239C848.9 247.8 840.2 254.7 829.5 259.7C818.8 264.6 807.2 267.2 794.6 267.2C778.7 267.2 764.5 263.8 752.2 257.1C739.9 250.4 730.3 240.5 723.3 227.5C716.3 214.4 712.8 198.9 712.8 180.8L712.8 62L764.4 62L764.4 173.5C764.4 189.6 768.5 202 776.6 210.6C784.7 219.3 795.7 223.6 809.8 223.6C824 223.6 835.2 219.3 843.3 210.6C851.4 202 855.5 189.6 855.5 173.5L855.5 62L907.5 62Z";
+
 export function Logo({ className = "" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 392 148" role="img" aria-label="nöou" className={className} fill="none">
-      <path d="M107 34Q150-4 193 34" stroke="#b026ee" strokeWidth="18" strokeLinecap="round" />
-      <g stroke="#fff" strokeWidth="25">
-        <path d="M14.5 146V54M14.5 146V96a27 27 0 0 1 54 0v50" />
-        <circle cx="148" cy="100" r="34" />
-        <circle cx="248" cy="100" r="34" />
-        <path d="M377.5 54v92M377.5 54v50a28 28 0 0 1-56 0V54" />
-      </g>
+    <svg viewBox="0 0 908 268" role="img" aria-label="Noou" className={className}>
+      <path d={logoAccent} fill="#671580" />
+      <path d={logoLetters} fill="#e8cd2b" fillRule="evenodd" />
     </svg>
   );
 }
@@ -15,42 +16,26 @@ export function Logo({ className = "" }: { className?: string }) {
 const crescent =
   "M1098 492C985 492 912 590 912 717S985 944 1098 944C1158 940 1160 860 1110 842 1050 822 1020 780 1020 717S1050 610 1110 590C1160 570 1155 494 1098 492Z";
 
-/** Isotipo gigante de neón. Comparte coordenadas con mascota-hero.webp (1236×1080). */
-export function NeonMark({ className = "" }: { className?: string }) {
+/** Isotipo con volumen. Comparte coordenadas con mascota-hero.webp (1236×1080). */
+export function SolidMark({ className = "" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 1236 1080" aria-hidden className={`overflow-visible ${className}`}>
+    <svg viewBox="0 0 1236 1080" aria-hidden className={className}>
       <defs>
-        <linearGradient id="nm-fill" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#a620e8" />
-          <stop offset=".5" stopColor="#8b10cf" />
-          <stop offset="1" stopColor="#a51fe6" />
+        <linearGradient id="sm-fill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#a14cb4" />
+          <stop offset="1" stopColor="#853496" />
         </linearGradient>
-        <filter id="nm-glow" x="-40%" y="-40%" width="180%" height="180%">
-          <feGaussianBlur stdDeviation="26" />
-        </filter>
-        <filter id="nm-soft" x="-20%" y="-20%" width="140%" height="140%">
-          <feGaussianBlur stdDeviation="7" />
-        </filter>
-        <clipPath id="nm-clip"><path d={crescent} /></clipPath>
-        <g id="nm-c">
-          <path d={crescent} fill="url(#nm-fill)" />
-          <g clipPath="url(#nm-clip)" fill="none">
-            <path d={crescent} stroke="#d65cff" strokeWidth="26" filter="url(#nm-soft)" />
-          </g>
-          <path d={crescent} fill="none" stroke="#f0a6ff" strokeWidth="3.5" />
+        <g id="sm-c">
+          <path d={crescent} fill="url(#sm-fill)" stroke="#c98bd6" strokeWidth="3" />
         </g>
       </defs>
-      <g className="animate-pulse-glow" fill="#a31bea" filter="url(#nm-glow)" opacity=".75">
-        <path d={crescent} />
-        <path d={crescent} transform="matrix(-1 0 0 1 1820 0)" />
-      </g>
       {/* canto lateral: da el volumen */}
-      <g fill="#6a08ab" stroke="#c94bf5" strokeWidth="2">
+      <g fill="#5f226d">
         <path d={crescent} transform="translate(-13 5)" />
         <path d={crescent} transform="matrix(-1 0 0 1 1807 5)" />
       </g>
-      <use href="#nm-c" transform="matrix(-1 0 0 1 1820 0)" />
-      <use href="#nm-c" />
+      <use href="#sm-c" transform="matrix(-1 0 0 1 1820 0)" />
+      <use href="#sm-c" />
     </svg>
   );
 }

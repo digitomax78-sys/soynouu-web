@@ -13,7 +13,7 @@ export function Process() {
   return (
     <section
       id="nosotros"
-      className="bg-[radial-gradient(55%_70%_at_60%_40%,#35066b,transparent),linear-gradient(180deg,#1c0339,#13012b)] pt-32 pb-24 lg:pt-40 lg:pb-32"
+      className="pt-32 pb-24 lg:pt-40 lg:pb-32"
     >
       <div className="wrap">
         <SectionHead top="Así" bottom="trabajamos" text="Un proceso claro, creativo y enfocado en tus objetivos." />

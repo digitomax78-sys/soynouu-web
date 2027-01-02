@@ -17,11 +17,11 @@ const names = { instagram: "Instagram", facebook: "Facebook", tiktok: "TikTok", 
 
 export function Footer() {
   return (
-    <footer className="bg-[linear-gradient(135deg,#0f0123,#0c0119_60%,#1a0233)] pt-8 pb-20">
+    <footer className="pt-8 pb-20">
       <div className="wrap">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[2.6fr_1fr_1.1fr]">
           <div className="flex flex-col gap-6 sm:col-span-2 lg:col-span-1 lg:flex-row lg:items-center lg:gap-12 lg:self-start lg:pt-5">
-            <Logo className="h-18 w-auto self-start" />
+            <Logo className="h-16 w-auto self-start" />
             <span aria-hidden className="hidden h-20 w-[3px] bg-violet lg:block" />
             <p className="text-lg leading-relaxed">
               Diseño · Impresión · DTF
@@ -34,7 +34,7 @@ export function Footer() {
             <ul className="mt-2 text-lg">
               {site.nav.map(({ label, id }) => (
                 <li key={id}>
-                  <a href={`#${id}`} className="inline-block py-1 transition-colors hover:text-neon">
+                  <a href={`#${id}`} className="inline-block py-1 transition-colors hover:text-sun">
                     {label}
                   </a>
                 </li>
@@ -49,7 +49,7 @@ export function Footer() {
                   <a
                     href={site.social[k] || undefined}
                     aria-label={names[k]}
-                    className="grid size-12 place-items-center transition-colors hover:text-neon"
+                    className="grid size-12 place-items-center transition-colors hover:text-sun"
                   >
                     <svg aria-hidden viewBox="0 0 24 24" className="size-8" fill="currentColor">
                       {icons[k]}
@@ -61,7 +61,7 @@ export function Footer() {
           </div>
         </div>
         <p className="mt-10 border-b-2 border-violet pb-5 text-base">
-          © 2026 nöou. Todos los derechos reservados.
+          © 2026 Noou. Todos los derechos reservados.
         </p>
       </div>
     </footer>

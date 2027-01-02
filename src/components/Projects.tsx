@@ -57,14 +57,14 @@ export function Projects() {
             {site.projects.map(({ title, image }) => (
               <li
                 key={title}
-                className="relative grid aspect-[3/4] w-[72%] shrink-0 snap-start place-items-center overflow-hidden rounded-3xl bg-[linear-gradient(150deg,#4d0482,#3a0066)] sm:w-[calc((100%-2.5rem)/3)]"
+                className="relative grid aspect-[3/4] w-[72%] shrink-0 snap-start place-items-center overflow-hidden rounded-3xl bg-violet sm:w-[calc((100%-2.5rem)/3)]"
               >
                 {image ? (
                   <Image src={image} alt={title} fill sizes="(min-width: 640px) 300px, 72vw" className="object-cover" />
                 ) : (
                   <>
                     <span className="sr-only">{title}</span>
-                    <Mark className="w-1/3 text-white/[.07]" />
+                    <Mark className="w-1/3 text-white/15" />
                   </>
                 )}
               </li>
@@ -80,7 +80,7 @@ export function Projects() {
                 aria-current={page === i}
                 className="group grid size-9 cursor-pointer place-items-center"
               >
-                <span className="size-4 rounded-full bg-[#c3b4d8] transition-colors group-hover:bg-neon group-aria-[current=true]:bg-violet" />
+                <span className="size-4 rounded-full bg-violet/30 transition-colors group-hover:bg-violet/60 group-aria-[current=true]:bg-violet" />
               </button>
             ))}
           </div>

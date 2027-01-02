@@ -5,25 +5,13 @@
 }
 
 @theme {
-  --color-night: #110129;
-  --color-abyss: #0c0119;
-  --color-plum: #24044f;
-  --color-grape: #470277;
-  --color-violet: #8a10d8;
-  --color-neon: #bf2cee;
-  --color-lilac: #efe6fc;
-  --color-sun: #ffe01b;
-  --animate-pulse-glow: pulse-glow 5s ease-in-out infinite;
-  --animate-spark: spark 1.6s ease-in-out infinite;
+  /* Paleta oficial de la guía de marca */
+  --color-night: #141414; /* fondos principales */
+  --color-lilac: #f7d7fd; /* secciones claras */
+  --color-violet: #913ca4; /* destacados */
+  --color-sun: #e7d747; /* botones */
   --animate-rise: rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
 
-  @keyframes pulse-glow {
-    50% { opacity: 0.6; }
-  }
-  @keyframes spark {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(0.8); }
-  }
   @keyframes rise {
     from { opacity: 0; transform: translateY(20px); }
   }
@@ -60,15 +48,6 @@
   font-weight: 700;
   line-height: 0.98;
   letter-spacing: -0.03em;
-}
-
-@utility text-neon-fade {
-  color: transparent;
-  background: linear-gradient(180deg, #cf3cf7 25%, #9d1be0 95%);
-  background-clip: text;
-  /* evita que se recorten las descendentes */
-  padding-bottom: 0.15em;
-  margin-bottom: -0.15em;
 }
 
 @utility no-scrollbar {

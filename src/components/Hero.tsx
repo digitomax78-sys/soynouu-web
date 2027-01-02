@@ -1,26 +1,18 @@
 import Image from "next/image";
 import mascot from "../../public/images/mascota-hero.webp";
 import { Button } from "./Button";
-import { NeonMark } from "./brand";
+import { SolidMark } from "./brand";
 
 export function Hero() {
   return (
-    <section
-      id="inicio"
-      className="relative overflow-hidden bg-[radial-gradient(60%_75%_at_72%_42%,#43067a_0%,#26044c_50%,transparent_100%),linear-gradient(90deg,#110129,#1b0339)]"
-    >
-      {/* piso iluminado */}
-      <div
-        aria-hidden
-        className="absolute inset-x-0 bottom-0 h-56 bg-[radial-gradient(55%_50%_at_62%_50%,#7d12c4a0,transparent)] lg:h-72"
-      />
-      <div className="wrap relative grid items-center pt-28 pb-24 lg:grid-cols-[1fr_1fr] lg:pt-28 lg:pb-24">
-        <div className="relative z-10 animate-rise">
-          <h1 className="title text-[clamp(2.1rem,10vw,4.5rem)] lg:text-[clamp(3.5rem,5.8vw,5.5rem)]">
-            <span className="block lg:whitespace-nowrap">Ideas que se ven.</span>
-            <span className="block text-neon-fade lg:whitespace-nowrap">Marcas que existen.</span>
+    <section id="inicio" className="relative">
+      <div className="wrap grid pt-28 lg:grid-cols-[1fr_auto] lg:pt-32">
+        <div className="animate-rise self-center lg:pb-24">
+          <h1 className="title text-[clamp(1.7rem,8vw,4.2rem)] whitespace-nowrap lg:text-[clamp(2.6rem,4.15vw,3.75rem)]">
+            <span className="block">Ideas que se ven.</span>
+            <span className="block text-violet">Marcas que se recuerdan.</span>
           </h1>
-          <p className="mt-6 max-w-[24em] max-lg:text-balance text-xl leading-snug font-light sm:text-2xl lg:max-w-[21em]">
+          <p className="mt-6 max-w-[24em] text-xl leading-snug font-light max-lg:text-balance sm:text-2xl lg:max-w-[21em]">
             Diseño, impresión y productos personalizados que dan vida a tu marca.
           </p>
           <Button href="#servicios" className="mt-8 lg:px-10 lg:text-xl">
@@ -28,15 +20,16 @@ export function Hero() {
           </Button>
         </div>
 
-        <div className="relative mx-auto mt-6 aspect-[1236/1080] w-full max-w-xl lg:mt-0 lg:-ml-[6%] lg:w-[118%] lg:max-w-none">
-          <div aria-hidden className="absolute top-[4%] left-[2%] h-[62%] w-[66%] rounded-full bg-[#8a18d8] opacity-45 blur-3xl" />
-          {/* reflejos sobre el piso */}
-          <div aria-hidden className="absolute bottom-[4%] left-[4%] h-[9%] w-[56%] rounded-[50%] bg-[#0c0119] opacity-80 blur-lg" />
-          <div aria-hidden className="absolute bottom-[3%] left-[54%] h-[10%] w-[42%] rounded-[50%] bg-[#b32bf5] opacity-60 blur-xl" />
-          <NeonMark className="absolute inset-0 size-full" />
+        {/* La mascota se sienta sobre la superficie lila de la sección siguiente (z-10) */}
+        <div className="relative z-20 mx-auto mt-6 -mb-9 aspect-[1236/1080] w-full max-w-xl self-end sm:-mb-16 lg:mt-0 lg:-mr-8 lg:ml-0 lg:w-[41vw] lg:max-w-[36rem]">
+          <div aria-hidden className="absolute top-[84.5%] left-[3%] h-[8%] w-[92%] rounded-[50%] bg-night/30 blur-lg" />
+          <div aria-hidden className="absolute top-[86%] left-[9%] h-[4.5%] w-[20%] rounded-[50%] bg-night/70 blur-[6px]" />
+          <div aria-hidden className="absolute top-[86%] left-[37%] h-[4.5%] w-[20%] rounded-[50%] bg-night/70 blur-[6px]" />
+          <div aria-hidden className="absolute top-[85.5%] left-[54%] h-[3%] w-[39%] rounded-[50%] bg-night/60 blur-[5px]" />
+          <SolidMark className="absolute inset-0 size-full" />
           <Image
             src={mascot}
-            alt="Nöou, la mascota de la marca, sentada y apoyada en el isotipo de neón"
+            alt="Noou, la mascota de la marca, sentada y apoyada en el isotipo"
             preload
             sizes="(min-width: 1024px) 700px, 100vw"
             className="absolute inset-0 size-full"

@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 const styles = {
   solid: "bg-sun text-night hover:bg-white",
   outline: "border-2 border-sun text-sun hover:bg-sun hover:text-night",
-  violet: "border-2 border-violet text-[#6d0ab0] hover:bg-violet hover:text-white",
+  violet: "border-2 border-violet text-violet hover:bg-violet hover:text-white",
 };
 
 export function Button({

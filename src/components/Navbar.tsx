@@ -38,12 +38,12 @@ export function Navbar() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
-        scrolled || open ? "bg-night/95 shadow-lg shadow-black/20" : ""
+        scrolled || open ? "bg-night" : ""
       }`}
     >
       <div className={`wrap flex items-center justify-between transition-[padding] duration-300 ${scrolled ? "py-3" : "py-5 lg:py-8"}`}>
-        <a href="#inicio" aria-label="nöou, ir al inicio">
-          <Logo className="h-11 w-auto lg:h-14" />
+        <a href="#inicio" aria-label="Noou, ir al inicio">
+          <Logo className="h-9 w-auto lg:h-12" />
         </a>
 
         <nav aria-label="Principal" className="hidden gap-9 lg:flex xl:gap-11">
@@ -52,7 +52,7 @@ export function Navbar() {
               key={id}
               href={`#${id}`}
               aria-current={active === id ? "location" : undefined}
-              className="relative py-2 text-lg transition-colors after:absolute after:-inset-x-1 after:bottom-0 after:h-[3px] after:origin-left after:scale-x-0 after:rounded-full after:bg-neon after:transition-transform after:duration-300 hover:text-[#e3b4ff] aria-[current]:after:scale-x-100"
+              className="relative py-2 text-lg transition-colors after:absolute after:-inset-x-1 after:bottom-0 after:h-[3px] after:origin-left after:scale-x-0 after:rounded-full after:bg-violet after:transition-transform after:duration-300 hover:text-lilac aria-[current]:after:scale-x-100"
             >
               {label}
             </a>
