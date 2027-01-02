@@ -1,4 +1,4 @@
-// Trazos extraídos de la guía de marca oficial (versión para fondo negro). No modificar.
+// Trazos extraídos de la guía de marca oficial (versión blanca, para fondos morados). No modificar.
 const logoAccent =
   "M272.8 44.5L263.3 30.2C261 26.7 261.9 21.9 265.4 19.7C266.8 18.8 268.3 18 269.7 17.2C289.9 5.6 312.9 -0.4 336.4 -0.4C359.6 -0.4 382.5 5.5 402.5 16.8C403.3 17.3 404.1 17.7 404.9 18.2C408.5 20.3 409.6 25.1 407.4 28.7L398.2 43.2C396.1 46.5 391.9 47.5 388.6 45.6C388.3 45.4 387.9 45.2 387.6 45C372.1 36.2 354.4 31.6 336.4 31.6C318.2 31.6 300.4 36.3 284.8 45.2C284 45.7 283.1 46.2 282.3 46.7C279 48.7 274.9 47.7 272.8 44.5Z";
 const logoLetters =
@@ -7,8 +7,8 @@ const logoLetters =
 export function Logo({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 908 268" role="img" aria-label="Noou" className={className}>
-      <path d={logoAccent} fill="#671580" />
-      <path d={logoLetters} fill="#e8cd2b" fillRule="evenodd" />
+      <path d={logoAccent} fill="#fff" />
+      <path d={logoLetters} fill="#fff" fillRule="evenodd" />
     </svg>
   );
 }

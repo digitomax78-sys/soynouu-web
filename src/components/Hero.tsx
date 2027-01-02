@@ -10,7 +10,7 @@ export function Hero() {
         <div className="animate-rise self-center lg:pb-24">
           <h1 className="title text-[clamp(1.7rem,8vw,4.2rem)] whitespace-nowrap lg:text-[clamp(2.6rem,4.15vw,3.75rem)]">
             <span className="block">Ideas que se ven.</span>
-            <span className="block text-violet">Marcas que se recuerdan.</span>
+            <span className="block text-lilac">Marcas que se recuerdan.</span>
           </h1>
           <p className="mt-6 max-w-[24em] text-xl leading-snug font-light max-lg:text-balance sm:text-2xl lg:max-w-[21em]">
             Diseño, impresión y productos personalizados que dan vida a tu marca.

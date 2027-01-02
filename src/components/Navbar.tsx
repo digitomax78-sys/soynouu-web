@@ -52,7 +52,7 @@ export function Navbar() {
               key={id}
               href={`#${id}`}
               aria-current={active === id ? "location" : undefined}
-              className="relative py-2 text-lg transition-colors after:absolute after:-inset-x-1 after:bottom-0 after:h-[3px] after:origin-left after:scale-x-0 after:rounded-full after:bg-violet after:transition-transform after:duration-300 hover:text-lilac aria-[current]:after:scale-x-100"
+              className="relative py-2 text-lg transition-colors after:absolute after:-inset-x-1 after:bottom-0 after:h-[3px] after:origin-left after:scale-x-0 after:rounded-full after:bg-lilac after:transition-transform after:duration-300 hover:text-lilac aria-[current]:after:scale-x-100"
             >
               {label}
             </a>

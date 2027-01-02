@@ -6,7 +6,7 @@
 
 @theme {
   /* Paleta oficial de la guía de marca */
-  --color-night: #141414; /* fondos principales */
+  --color-night: #4a055b; /* fondos principales: pedido por el cliente en lugar del negro #141414 */
   --color-lilac: #f7d7fd; /* secciones claras */
   --color-violet: #913ca4; /* destacados */
   --color-sun: #e7d747; /* botones */
