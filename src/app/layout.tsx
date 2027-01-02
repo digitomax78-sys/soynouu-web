@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Diseño, impresión, DTF y productos personalizados que dan vida a tu marca. Convertimos tus ideas en soluciones reales.",
 };
 
-export const viewport: Viewport = { themeColor: "#4a055b" };
+export const viewport: Viewport = { themeColor: "#340a58" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
